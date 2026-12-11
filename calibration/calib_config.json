@@ -1,0 +1,38 @@
+{
+  "_note": "EDIT every size to what you MEASURED on the printed board and cubes with a caliper, in metres.",
+  "board": {
+    "squares_x": 12,
+    "squares_y": 8,
+    "square_len_m": 0.07,
+    "marker_len_m": 0.052,
+    "dictionary": "DICT_5X5_250",
+    "legacy_pattern": false
+  },
+  "cubes": [
+    {
+      "name": "small",
+      "edge_m": 0.025,
+      "squares": 3,
+      "margin_m": 0.002,
+      "marker_ratio": 0.75,
+      "dictionary": "DICT_4X4_250",
+      "first_marker_id": 0
+    },
+    {
+      "name": "large",
+      "edge_m": 0.05,
+      "squares": 4,
+      "margin_m": 0.003,
+      "marker_ratio": 0.75,
+      "dictionary": "DICT_4X4_250",
+      "first_marker_id": 24
+    }
+  ],
+  "acceptance": {
+    "intrinsic_rms_px": 0.5,
+    "extrinsic_rms_px": 1.0,
+    "board_corner_error_mm": 3.0,
+    "cube_scale_tolerance_pct": 1.0,
+    "cube_face_residual_mm": 1.0
+  }
+}
