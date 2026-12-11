@@ -1,0 +1,62 @@
+{
+  "landmarks": {
+    "units": "m",
+    "xyz_pattern": "{name}_{AXIS}",
+    "frame_column": "frame",
+    "time_column": null,
+    "fps": 60,
+    "points": {
+      "L_shoulder": "pose_left_shoulder",
+      "R_shoulder": "pose_right_shoulder",
+      "L_elbow": "pose_left_elbow",
+      "R_elbow": "pose_right_elbow",
+      "L_wrist": "pose_left_wrist",
+      "R_wrist": "pose_right_wrist",
+      "L_hand_wrist": "handL_wrist",
+      "L_thumb_tip": "handL_thumb_tip",
+      "L_index_tip": "handL_index_tip",
+      "L_index_mcp": "handL_index_mcp",
+      "L_index_pip": "handL_index_pip",
+      "L_pinky_mcp": "handL_pinky_mcp",
+      "L_pinky_pip": "handL_pinky_pip",
+      "R_hand_wrist": "handR_wrist",
+      "R_thumb_tip": "handR_thumb_tip",
+      "R_index_tip": "handR_index_tip",
+      "R_index_mcp": "handR_index_mcp",
+      "R_index_pip": "handR_index_pip",
+      "R_pinky_mcp": "handR_pinky_mcp",
+      "R_pinky_pip": "handR_pinky_pip"
+    }
+  },
+  "anthro": {
+    "tolerance_cm": {
+      "arm": 2.0,
+      "shoulder": 4.0,
+      "hand": 0.8
+    },
+    "max_sd_cm": {
+      "arm": 1.5,
+      "shoulder": 1.5,
+      "hand": 0.4
+    },
+    "prior_sigma_cm": {
+      "arm": 1.0,
+      "shoulder": 3.0,
+      "hand": 0.4
+    },
+    "height_ratio_tolerance_pct": 25.0,
+    "static_window_s": 2.0,
+    "qc_k_sigma": 3.0
+  },
+  "cube": {
+    "min_hold_s": 1.0,
+    "max_tip_speed_cm_s": 3.0,
+    "max_aperture_sd_cm": 0.3,
+    "min_valid_frac": 0.8,
+    "scale_tolerance_pct": 3.0,
+    "expected_pad_offset_cm": [
+      0.5,
+      3.0
+    ]
+  }
+}

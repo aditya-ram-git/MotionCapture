@@ -1,0 +1,84 @@
+{
+  "calibration": {
+    "pose_convention": "world_to_camera",
+    "units_per_meter": 1.0,
+    "image_size": [
+      1920,
+      1080
+    ]
+  },
+  "cameras": {
+    "front": "cam1",
+    "left45": "cam2",
+    "right45": "cam3",
+    "left90": "cam4",
+    "right90": "cam5",
+    "overhead": "cam6"
+  },
+  "trusted": [
+    "front",
+    "left45",
+    "right45"
+  ],
+  "fix": [
+    "left90",
+    "right90",
+    "overhead"
+  ],
+  "left_is": "participant",
+  "world_up": [
+    0,
+    0,
+    1
+  ],
+  "layout": {
+    "front": 0,
+    "left45": 45,
+    "right45": -45,
+    "left90": 90,
+    "right90": -90,
+    "overhead": "overhead"
+  },
+  "layout_tolerance_deg": 15,
+  "landmarks_2d": {
+    "file_pattern": "{trial}_{cam}.csv",
+    "frame_column": "frame",
+    "coords": "pixels",
+    "pose_column": "pose_{name}_{f}",
+    "hand_column": "{hand}_{name}_{f}",
+    "hand_tokens": {
+      "L": "handL",
+      "R": "handR"
+    },
+    "fields": {
+      "x": "x",
+      "y": "y",
+      "c": "c"
+    },
+    "hand_fields": {
+      "x": "x",
+      "y": "y",
+      "c": "c"
+    }
+  },
+  "triangulation": {
+    "max_reproj_px": 15.0,
+    "min_conf": 0.3
+  },
+  "pnp": {
+    "max_frames": 300,
+    "ransac_px": 8.0,
+    "iterations": 5000,
+    "min_conf": 0.5,
+    "ambiguity_ratio": 0.8,
+    "ambiguity_distance_m": 0.2
+  },
+  "labels": {
+    "ratio": 0.6,
+    "max_px": 40.0,
+    "min_sep_px": 12.0,
+    "temporal_gap": 5,
+    "min_conf": 0.3,
+    "uncertain_action": "drop"
+  }
+}
